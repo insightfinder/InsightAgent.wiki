@@ -24,9 +24,10 @@ For instructions click [here](https://github.com/insightfinder/InsightAgent/wiki
 
 ## Cadvisor
 Cadvisor agent is used to monitor performance metrics of docker containers using the cadvisor docker container.
+For instructions click [here](https://github.com/insightfinder/InsightAgent/wiki/Cadvisor)
 
 ## Daemonset
-Daemonset agent is used to deploy insightfinder agent as kubernetes daemonset to monitor performance  metrics of docker containers.
+Daemonset agent is used to deploy insightfinder agent as kubernetes daemonset to monitor performance  metrics of docker containers. For instructions click 
 
 ## Instructions to register a project in Insightfinder.com
 * Go to the link https://insightfinder.com/
