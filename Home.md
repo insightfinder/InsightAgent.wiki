@@ -12,6 +12,7 @@ The following types of agents are available:
 
 ## Proc
 Proc agent is used to monitor system performance metrics on bare metal machines or virtual machines.
+[Instructions](https://github.com/insightfinder/InsightAgent/wiki/Proc)
 
 ## Docker remote api
 Docker remote api agent is used to monitor performance metrics of docker containers using docker remote api.
