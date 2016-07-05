@@ -27,7 +27,7 @@ Daemonset agent is used to deploy insightfinder agent as kubernetes daemonset to
 
 ## Instructions to register a project in Insightfinder.com
 
-    Go to the link https://insightfinder.com/
-    Sign in with the user credentials or sign up for a new account.
-    Go to Settings and Register for a project under "Insight Agent" tab.
-    Give a project name, select appropriate Project Type. Click Register.
+    - Go to the link https://insightfinder.com/
+    - Sign in with the user credentials or sign up for a new account.
+    - Go to Settings and Register for a project under "Insight Agent" tab.
+    - Give a project name, select appropriate Project Type. Click Register.
