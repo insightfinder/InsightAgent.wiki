@@ -16,6 +16,7 @@ For instructions click [here](https://github.com/insightfinder/InsightAgent/wiki
 
 ## Docker remote api
 Docker remote api agent is used to monitor performance metrics of docker containers using docker remote api.
+For instructions click [here](https://github.com/insightfinder/InsightAgent/wiki/Docker-Remote-Api)
 
 ## Cgroup
 Cgroup agent is used to monitor performance metrics of docker containers using cgroups.
