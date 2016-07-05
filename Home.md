@@ -10,4 +10,5 @@ The following types of agents are available:
     cadvisor
     daemonset
 
-Instructions on how to use each agent is available in the README file of each agent folders.
+## Proc
+Proc agent is used to monitor system performance metrics on bare metal machines or virtual machines.
