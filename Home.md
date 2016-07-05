@@ -30,3 +30,4 @@ Daemonset agent is used to deploy insightfinder agent as kubernetes daemonset to
 * Sign in with the user credentials or sign up for a new account.
 * Go to Settings and Register for a project under "Insight Agent" tab.
 * Give a project name, select appropriate Project Type. Click Register.
+* Note down license key which is available in "User Account Information". To go to "User Account Information", click the userid on the top right corner.
