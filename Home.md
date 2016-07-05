@@ -20,6 +20,7 @@ For instructions click [here](https://github.com/insightfinder/InsightAgent/wiki
 
 ## Cgroup
 Cgroup agent is used to monitor performance metrics of docker containers using cgroups.
+For instructions click [here](https://github.com/insightfinder/InsightAgent/wiki/Cgroup)
 
 ## Cadvisor
 Cadvisor agent is used to monitor performance metrics of docker containers using the cadvisor docker container.
