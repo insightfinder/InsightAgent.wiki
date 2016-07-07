@@ -13,25 +13,25 @@ The following types of agents are available:
 
 ## Proc
 Proc agent is used to monitor system performance metrics on bare metal machines or virtual machines.
-For instructions click [here](https://github.com/insightfinder/InsightAgent/wiki/Proc)
+For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/proc/README.md).
 
 ## Docker remote api
 Docker remote api agent is used to monitor performance metrics of docker containers using docker remote api.
-For instructions click [here](https://github.com/insightfinder/InsightAgent/wiki/Docker-Remote-Api)
+For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/docker_remote_api/README.md).
 
 ## Cgroup
 Cgroup agent is used to monitor performance metrics of docker containers using cgroups.
-For instructions click [here](https://github.com/insightfinder/InsightAgent/wiki/Cgroup)
+For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/cgroup/README.md).
 
 ## Cadvisor
 Cadvisor agent is used to monitor performance metrics of docker containers using the cadvisor docker container.
-For instructions click [here](https://github.com/insightfinder/InsightAgent/wiki/Cadvisor)
+For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/cadvisor/README.md).
 
 ## Daemonset
-Daemonset agent is used to deploy insightfinder agent as kubernetes daemonset to monitor performance  metrics of docker containers. For instructions click [here](https://github.com/insightfinder/InsightAgent/wiki/Daemonset)
+Daemonset agent is used to deploy insightfinder agent as kubernetes daemonset to monitor performance  metrics of docker containers. For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/daemonset/README.md).
 
 ## File Replay
-InsightAgent supports replay mode in which the data from the csv file is read and sent to insightfinder server.
+InsightAgent supports replay mode in which the data from the csv file is read and sent to insightfinder server. For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/filereplay/README.md).
 
 ## Instructions to register a project in Insightfinder.com
 * Go to the link https://insightfinder.com/
