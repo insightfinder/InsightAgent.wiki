@@ -30,6 +30,9 @@ For instructions click [here](https://github.com/insightfinder/InsightAgent/wiki
 ## Daemonset
 Daemonset agent is used to deploy insightfinder agent as kubernetes daemonset to monitor performance  metrics of docker containers. For instructions click [here](https://github.com/insightfinder/InsightAgent/wiki/Daemonset)
 
+## File Replay
+InsightAgent supports replay mode in which the data from the csv file is read and sent to insightfinder server.
+
 ## Instructions to register a project in Insightfinder.com
 * Go to the link https://insightfinder.com/
 * Sign in with the user credentials or sign up for a new account.
