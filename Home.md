@@ -9,6 +9,7 @@ The following types of agents are available:
     cgroup
     cadvisor
     daemonset
+    file replay
 
 ## Proc
 Proc agent is used to monitor system performance metrics on bare metal machines or virtual machines.
