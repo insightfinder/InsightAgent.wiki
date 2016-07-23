@@ -10,6 +10,7 @@ The following types of agents are available:
     cadvisor
     daemonset
     file replay
+    elasticsearch
 
 ## Proc
 Proc agent is used to monitor system metrics on bare metal machines or virtual machines.
@@ -32,6 +33,9 @@ Daemonset agent is used to deploy insightfinder agent as kubernetes daemonset to
 
 ## File Replay
 InsightAgent supports replay mode in which the data from the csv file is read and sent to insightfinder server. For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/filereplay/README.md).
+
+## ElasticSearch
+InsightFinder agent can be used to collect metrics from elasticsearch. For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/elasticsearch/README.md).
 
 ## Instructions to register a project in Insightfinder.com
 * Go to the link https://insightfinder.com/
