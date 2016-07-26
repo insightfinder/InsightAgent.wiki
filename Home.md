@@ -11,6 +11,8 @@ The following types of agents are available:
     daemonset
     file replay
     elasticsearch
+    hypervisor
+    collectd
 
 ## Proc
 Proc agent is used to monitor system metrics on bare metal machines or virtual machines.
@@ -36,6 +38,12 @@ InsightAgent supports replay mode in which the data from the csv file is read an
 
 ## ElasticSearch
 InsightFinder agent can be used to collect metrics from elasticsearch. For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/elasticsearch/README.md).
+
+## Hypervisor
+InsightFinder agent can be used to monitor system performance metrics of hypervisor hosts. For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/hypervisor/README.md)
+
+## Collectd
+InsightFinder agent can be used to monitor system performance metrics on bare metal machines or virtual machines using collectd. For instructions click [here](https://github.com/insightfinder/InsightAgent/tree/master/collectd)
 
 ## Instructions to register a project in Insightfinder.com
 * Go to the link https://insightfinder.com/
