@@ -5,14 +5,16 @@ InsightFinder agents can be used to monitor system performance on bare-metal mac
 The following types of agents are available:
 
     proc
-    docker_remote_api
     cgroup
     cadvisor
+    docker_remote_api
     daemonset
     file replay
+    collectd
     elasticsearch
     hypervisor
-    collectd
+    
+    
 
 ## Proc
 Proc agent is used to monitor system metrics on bare metal machines or virtual machines.
