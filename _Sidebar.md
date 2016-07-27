@@ -5,6 +5,6 @@
 + [Cadvisor](https://github.com/insightfinder/InsightAgent/wiki/Cadvisor)
 + [Docker Remote API](https://github.com/insightfinder/InsightAgent/wiki/Docker-remote-Api)
 + [Daemonset](https://github.com/insightfinder/InsightAgent/wiki/Daemonset)
-+ [File Replay](https://github.com/insightfinder/InsightAgent/wiki/File_Replay)
++ [File Replay](https://github.com/insightfinder/InsightAgent/wiki/File-Replay)
 + [ElasticSearch](https://github.com/insightfinder/InsightAgent/wiki/ElasticSearch)
 + [Hypervisor](https://github.com/insightfinder/InsightAgent/wiki/Hypervisor)
