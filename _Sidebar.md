@@ -1,5 +1,5 @@
 
-1.[Home](https://github.com/insightfinder/InsightAgent/wiki)
+[Home](https://github.com/insightfinder/InsightAgent/wiki)
 + [Proc](https://github.com/insightfinder/InsightAgent/wiki/Proc)
 + [Cgroup](https://github.com/insightfinder/InsightAgent/wiki/Cgroup)
 + [Cadvisor](https://github.com/insightfinder/InsightAgent/wiki/Cadvisor)
