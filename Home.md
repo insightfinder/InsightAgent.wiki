@@ -37,7 +37,7 @@ For instructions click [here](https://github.com/insightfinder/InsightAgent/blob
 Daemonset agent is used to deploy insightfinder agent as kubernetes daemonset to monitor performance  metrics of docker containers. For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/daemonset/README.md).
 
 ## LogFileReplay
-InsightFinder agent supports replay mode of json log files in which the data from the json file is read and sent to insightfinder server For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/filereplay/README.md).
+InsightFinder agent supports replay mode of json log files in which the data from the json file is read and sent to insightfinder server. For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/logFileReplay/README.md).
 
 ## MetricFileReplay
 InsightFinder Agent supports replay mode of metric csv files in which the data from the csv file is read and sent to insightfinder server. For instructions click [here]
