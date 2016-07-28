@@ -9,7 +9,8 @@ The following types of agents are available:
     cadvisor
     docker_remote_api
     daemonset
-    file replay
+    logFileReplay
+    metricFileReplay
     collectd
     elasticsearch
     hypervisor
@@ -35,8 +36,12 @@ For instructions click [here](https://github.com/insightfinder/InsightAgent/blob
 ## Daemonset
 Daemonset agent is used to deploy insightfinder agent as kubernetes daemonset to monitor performance  metrics of docker containers. For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/daemonset/README.md).
 
-## File Replay
-InsightAgent supports replay mode in which the data from the csv file is read and sent to insightfinder server. For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/filereplay/README.md).
+## LogFileReplay
+InsightFinder agent supports replay mode of json log files in which the data from the json file is read and sent to insightfinder server For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/filereplay/README.md).
+
+## MetricFileReplay
+InsightFinder Agent supports replay mode of metric csv files in which the data from the csv file is read and sent to insightfinder server. For instructions click [here]
+ (https://github.com/insightfinder/InsightAgent/blob/master/metricFileReplay/README.md).
 
 ## Collectd
 InsightFinder agent can be used to monitor system performance metrics on bare metal machines or virtual machines using collectd. For instructions click [here](https://github.com/insightfinder/InsightAgent/tree/master/collectd)
