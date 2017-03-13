@@ -1,56 +1,60 @@
 # InsightAgent
 
-InsightFinder agents can be used to monitor system performance on bare-metal machines, virtual machines and for docker containers.
+InsightFinder agents can be used to monitor system performance on bare-metal machines, virtual machines and for Docker containers.
 
 The following types of agents are available:
 
-    proc
-    cgroup
-    cadvisor
-    docker_remote_api
+    AWS EC2
+    cAdvisor 
+    cgroup (Linux control groups)
+    collectd (requires collectd agent)
     daemonset
-    logFileReplay
-    metricFileReplay
-    collectd
-    elasticsearch
-    hypervisor
+    DataDog
+    Docker Remote API
+    Elasticsearch/ELK
+    hypervisor (VMware)
+    jolokia
+    Kafka (storage adapter
+    KVM
+    Log File Replay
+    Log Streaming (requires td-agent)
+    Metric FileReplay
+    New Relic
+    /proc
+    Splunk 
     
-    
+
+## cAdvisor
+cAdvisor agent is used to monitor system metrics of Docker containers using the cAdvisor Docker container.
+For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/cadvisor/README.md).
+
+## cgroup
+cgroup agent is used to monitor system metrics of processes using Linux control groups.
+For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/cgroup/README.md).
+
+## collectd
+InsightFinder agent can be used to monitor system performance metrics on bare metal machines or virtual machines using collectd agent with its CSV plugin. For instructions click [here](https://github.com/insightfinder/InsightAgent/tree/master/collectd)
+
+## daemonset
+Daemonset agent is used to deploy Insight Agent as a Kubernetes daemonset to monitor performance  metrics of Docker containers. For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/daemonset/README.md).
+
+## Docker Remote API
+This agent is used to monitor system metrics of Docker containers using Docker's Remote API.
+For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/docker_remote_api/README.md).
+
+## Elasticsearch/ELK
+InsightFinder agent can be used to collect metrics from Elasticsearch. For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/elasticsearch/README.md).
+
+## Log File Replay
+InsightFinder agent supports replay mode of JSON log files in which the file is read and sent to the InsightFinder server. For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/logFileReplay/README.md).
+
+## Metric File Replay
+InsightFinder Agent supports replay mode of metric CSV files in which the file is read and the contents sent to the InsightFinder server. For instructions click [here]
+ (https://github.com/insightfinder/InsightAgent/blob/master/metricFileReplay/README.md).
 
 ## Proc
 Proc agent is used to monitor system metrics on bare metal machines or virtual machines.
 For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/proc/README.md).
-
-## Cgroup
-Cgroup agent is used to monitor system metrics of docker containers using cgroups.
-For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/cgroup/README.md).
-
-## Cadvisor
-Cadvisor agent is used to monitor system metrics of docker containers using the cadvisor docker container.
-For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/cadvisor/README.md).
-
-## Docker remote api
-Docker remote api agent is used to monitor system metrics of docker containers using docker remote api.
-For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/docker_remote_api/README.md).
-
-## Daemonset
-Daemonset agent is used to deploy insightfinder agent as kubernetes daemonset to monitor performance  metrics of docker containers. For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/daemonset/README.md).
-
-## LogFileReplay
-InsightFinder agent supports replay mode of json log files in which the data from the json file is read and sent to insightfinder server. For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/logFileReplay/README.md).
-
-## MetricFileReplay
-InsightFinder Agent supports replay mode of metric csv files in which the data from the csv file is read and sent to insightfinder server. For instructions click [here]
- (https://github.com/insightfinder/InsightAgent/blob/master/metricFileReplay/README.md).
-
-## Collectd
-InsightFinder agent can be used to monitor system performance metrics on bare metal machines or virtual machines using collectd. For instructions click [here](https://github.com/insightfinder/InsightAgent/tree/master/collectd)
-
-## ElasticSearch
-InsightFinder agent can be used to collect metrics from elasticsearch. For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/elasticsearch/README.md).
-
-## Hypervisor
-InsightFinder agent can be used to monitor system performance metrics of hypervisor hosts. For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/hypervisor/README.md)
 
 
 ## Instructions to register a project in Insightfinder.com
