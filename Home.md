@@ -12,7 +12,7 @@ The following types of agents are available:
 *  [DataDog](#datadog)
 *  [Docker Remote API](#docker-remote-api)
 *  [Elasticsearch/ELK](#elasticsearchelk)
-*  [hypervisor](#hypervisor) (VMware)
+*  [hypervisor](#hypervisor-vmware) (VMware)
 *  [Jolokia](#jolokia)
 *  [Kafka](#kafka) (storage adapter)
 *  [KVM](#kvm)
