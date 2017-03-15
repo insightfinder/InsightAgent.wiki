@@ -4,7 +4,7 @@ InsightFinder agents can be used to monitor system performance on bare-metal mac
 
 The following types of agents are available:
 
-*  AWS EC2
+*  [AWS EC2](#aws-ec2)
 *  cAdvisor 
 *  cgroup (Linux control groups)
 *  collectd (requires collectd agent)
