@@ -22,7 +22,7 @@ The following types of agents are available:
 *  [New Relic](#new-relic)
 *  [/proc](#proc)
 *  [Splunk](#splunk)
-*  [Syscall](#syscall) 
+*  [syscall](#syscall) 
    
  
 ## AWS EC2
