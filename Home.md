@@ -4,25 +4,26 @@ InsightFinder agents can be used to monitor system performance on bare-metal mac
 
 The following types of agents are available:
 
-    AWS EC2
-    cAdvisor 
-    cgroup (Linux control groups)
-    collectd (requires collectd agent)
-    daemonset
-    DataDog
-    Docker Remote API
-    Elasticsearch/ELK
-    hypervisor (VMware)
-    jolokia
-    Kafka (storage adapter
-    KVM
-    Log File Replay
-    Log Streaming (requires td-agent)
-    Metric FileReplay
-    New Relic
-    /proc
-    Splunk 
-    
+*  AWS EC2
+*  cAdvisor 
+*  cgroup (Linux control groups)
+*  collectd (requires collectd agent)
+*  daemonset
+*  DataDog
+*  Docker Remote API
+*  Elasticsearch/ELK
+*  hypervisor (VMware)
+*  jolokia
+*  Kafka (storage adapter
+*  KVM
+*  Log File Replay
+*  Log Streaming (requires td-agent)
+*  Metric FileReplay
+*  New Relic
+*  /proc
+*  Splunk 
+   
+ 
 ## AWS EC2
 This agent monitors and reports system metrics for your AWS EC2 instances.
 For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/ec2monitoring/README.md).
