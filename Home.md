@@ -35,7 +35,7 @@ cAdvisor agent is used to monitor system metrics of Docker containers using the 
 
 For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/cadvisor/README.md).
 
-## cgroups
+## cgroup
 This agent is used to monitor system metrics of processes using Linux control groups.
 
 For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/cgroup/README.md).
