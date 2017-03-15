@@ -11,7 +11,7 @@ The following types of agents are available:
 *  [daemonset](#daemonset)
 *  [DataDog](#datadog)
 *  [Docker Remote API](#docker-remote-api)
-*  [Elasticsearch/ELK](#elasticsearch/elk)
+*  [Elasticsearch/ELK](#elasticsearchelk)
 *  [hypervisor](#hypervisor) (VMware)
 *  [Jolokia](#jolokia)
 *  [Kafka](#kafka) (storage adapter)
@@ -20,7 +20,7 @@ The following types of agents are available:
 *  [Log Streaming](#log-streaming) (requires td-agent)
 *  [Metric File Replay](#metric-file-replay)
 *  [New Relic](#new-relic)
-*  [/proc](#/proc)
+*  [/proc](#proc)
 *  [Splunk](#splunk)
 *  [Syscall](#syscall) 
    
