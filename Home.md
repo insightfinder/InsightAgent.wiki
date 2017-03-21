@@ -93,7 +93,7 @@ For instructions click [here](https://github.com/insightfinder/InsightAgent/blob
 ## Log Streaming
 InsightFinder's Log Streaming agent couples with fluentd's td-agent to monitor log files and send incremental updates to an InsightFinder server. This agent requires a locally installed and configured td-agent installation.
 
-For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/logstreaming/README.md).
+For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/logStreaming/README.md).
 
 ## Metric File Replay
 InsightFinder Agent supports replay mode of metric CSV files in which the file is read and the contents sent to the InsightFinder server. 
