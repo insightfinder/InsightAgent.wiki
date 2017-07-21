@@ -19,7 +19,6 @@ The following types of agents are available:
 *  [Log File Replay](#log-file-replay)
 *  [Log Streaming](#log-streaming) (requires td-agent)
 *  [Metric File Replay](#metric-file-replay)
-*  [New Relic](#new-relic)
 *  [/proc](#proc)
 *  [Splunk](#splunk)
 *  [syscall](#syscall) 
