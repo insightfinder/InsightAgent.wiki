@@ -12,18 +12,18 @@ The following types of agents are available:
 *  [DataDog](#datadog)
 *  [Docker Remote API](#docker-remote-api)
 *  [Elasticsearch/ELK](#elasticsearchelk)
-*  [fluentd (Log Streaming)](#td-agent)
+*  [fluentd (Log Streaming)](#fluentdtd-agent)
 *  [hypervisor](#hypervisor-vmware) (VMware)
 *  [Jolokia](#jolokia)
 *  [Kafka](#kafka) (storage adapter)
 *  [KVM](#kvm)
 *  [Log File Replay](#log-file-replay)
-*  Log Streaming Agent (See [fluentd/td-agent](#td-agent))
+*  Log Streaming Agent (See [fluentd/td-agent](#fluentdtd-agent))
 *  [Metric File Replay](#metric-file-replay)
 *  [/proc](#proc)
 *  [Splunk](#splunk)
 *  [syscall](#syscall) 
-*  [td-agent (Log Streaming)](#td-agent)
+*  [td-agent (Log Streaming)](#fluentdtd-agent)
  
 ## AWS EC2
 This agent monitors and reports system metrics for your AWS EC2 instances.
@@ -90,7 +90,7 @@ The Insight Agent supports replay mode of JSON log files in which the file is re
 
 For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/logFileReplay/README.md).
 
-## Log Streaming (DEPRECATED - See [td-agent](#td-agent)
+## Log Streaming (DEPRECATED - See [td-agent](#fluentdtd-agent)
 InsightFinder's Log Streaming agent couples with fluentd's td-agent to monitor log files and send incremental updates to an InsightFinder server. This agent requires a locally installed and configured td-agent installation.
 
 For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/logStreaming/README.md).
@@ -119,7 +119,7 @@ For more information and to install in your environment, please click [here](htt
 The syscall agent monitors your Linux kernel for anomalies in the frequency and or performance of syscalls and patterns of syscalls called "signatures".  This agent relies on an integration with the Linux Trace Toolkit: next generation (http://lttng.org).
 
 ## fluentd/td-agent
-For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/td-agent/README.md).
+For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/fluentdtd-agent/README.md).
 
 
 ## Instructions to register a project in Insightfinder.com
