@@ -119,7 +119,7 @@ For more information and to install in your environment, please click [here](htt
 The syscall agent monitors your Linux kernel for anomalies in the frequency and or performance of syscalls and patterns of syscalls called "signatures".  This agent relies on an integration with the Linux Trace Toolkit: next generation (http://lttng.org).
 
 ## fluentd/td-agent
-For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/fluentdtd-agent/README.md).
+For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/td-agent/README.md).
 
 
 ## Instructions to register a project in Insightfinder.com
