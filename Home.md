@@ -4,7 +4,6 @@ InsightFinder agents can be used to monitor system performance on bare-metal mac
 
 The following types of agents are available:
 
-*  [AWS EC2](#aws-ec2)
 *  [cAdvisor](#cadvisor) 
 *  [cgroup](#cgroup) (Linux control groups)
 *  [collectd](#collectd) (requires collectd agent)
@@ -12,24 +11,17 @@ The following types of agents are available:
 *  [DataDog](#datadog)
 *  [Docker Remote API](#docker-remote-api)
 *  [Elasticsearch/ELK](#elasticsearchelk)
-*  [fluentd (Log Streaming)](#fluentdtd-agent)
 *  [hypervisor](#hypervisor-vmware) (VMware)
 *  [Jolokia](#jolokia)
 *  [Kafka](#kafka) (storage adapter)
 *  [KVM](#kvm)
 *  [Log File Replay](#log-file-replay)
-*  Log Streaming Agent (See [fluentd/td-agent](#fluentdtd-agent))
 *  [Metric File Replay](#metric-file-replay)
 *  [/proc](#proc)
 *  [Splunk](#splunk)
 *  [syscall](#syscall) 
 *  [td-agent (Log Streaming)](#fluentdtd-agent)
  
-## AWS EC2
-This agent monitors and reports system metrics for your AWS EC2 instances.
-
-For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/ec2monitoring/README.md).
-
 ## cAdvisor
 cAdvisor agent is used to monitor system metrics of Docker containers using the cAdvisor Docker container.
 
@@ -90,20 +82,10 @@ The Insight Agent supports replay mode of JSON log files in which the file is re
 
 For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/logFileReplay/README.md).
 
-## Log Streaming (DEPRECATED - See [td-agent](#fluentdtd-agent)
-InsightFinder's Log Streaming agent couples with fluentd's td-agent to monitor log files and send incremental updates to an InsightFinder server. This agent requires a locally installed and configured td-agent installation.
-
-For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/logStreaming/README.md).
-
 ## Metric File Replay
 InsightFinder Agent supports replay mode of metric CSV files in which the file is read and the contents sent to the InsightFinder server. 
 
 For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/metricFileReplay/README.md).
-
-## New Relic
-This agent pulls various server metrics from New Relic's Performance API and reports them to an InsightFinder server.
-
-For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/newrelic/README.md).
 
 ## Proc
 The proc agent is used to monitor system metrics for Linux operating systems running on bare metal machines or virtual machines.
@@ -120,7 +102,6 @@ The syscall agent monitors your Linux kernel for anomalies in the frequency and 
 
 ## fluentd/td-agent
 For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/td-agent/README.md).
-
 
 ## Instructions to register a project in Insightfinder.com
 * Go to the link https://insightfinder.com/
