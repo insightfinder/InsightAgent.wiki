@@ -55,7 +55,7 @@ For instructions click [here](https://github.com/insightfinder/InsightAgent/blob
 ## Elasticsearch/ELK
 InsightFinder agent can be used to collect metrics from Elasticsearch and your Elastic Stack deployments (including ELK). 
 
-For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/elasticsearch/README.md).
+For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/elasticsearch-storage/Readme.md).
 
 ## Hypervisor (VMware)
 This agent monitors and reports system metrics for your VMware ESX/ESXi hosts.
