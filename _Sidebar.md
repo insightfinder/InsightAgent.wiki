@@ -7,7 +7,6 @@
 +  [daemonset](#daemonset)
 +  [DataDog](#datadog)
 +  [Docker Remote API](#docker-remote-api)
-+  [Elasticsearch/ELK](#elasticsearchelk)
 +  [fluentd](#fluentdtd-agent)
 +  [hypervisor](#hypervisor-vmware)
 +  [Jolokia](#jolokia)
