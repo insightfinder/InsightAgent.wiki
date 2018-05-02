@@ -21,6 +21,7 @@ The following types of agents are available:
 *  [Splunk](#splunk)
 *  [syscall](#syscall) 
 *  [td-agent (Log Streaming)](#fluentdtd-agent)
+*  [insightfinder-statsd-backend(statsD)](#insightfinder-statsd-backend)
  
 ## cAdvisor
 cAdvisor agent is used to monitor system metrics of Docker containers using the cAdvisor Docker container.
@@ -102,6 +103,11 @@ The syscall agent monitors your Linux kernel for anomalies in the frequency and 
 
 ## fluentd/td-agent
 For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/td-agent/README.md).
+
+## insightfinder-statsd-backend
+
+This is a statsD plugin to send statsD data to InsightFinder.
+For instructions click [here](https://github.com/insightfinder/InsightAgent/tree/master/insightfinder-statsd-backend).
 
 ## Instructions to register a project in Insightfinder.com
 * Go to the link https://insightfinder.com/
