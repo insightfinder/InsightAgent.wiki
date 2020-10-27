@@ -71,7 +71,7 @@ For instructions click [here](https://github.com/insightfinder/InsightAgent/blob
 ## Kafka
 This agent will read a configurable Kafka topic for metrics (CSV) or log files (JSON) and report that custom data to an InsightFinder server.
 
-For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/kafka/Readme.md).
+For instructions click [here](https://github.com/insightfinder/InsightAgent/blob/master/kafka2/README.md).
 
 ## KVM
 This agent uses libvirt on your system to monitor metrics about the KVM installation and guests on your Linux systems.
